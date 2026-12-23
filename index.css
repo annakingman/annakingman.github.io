@@ -1,0 +1,28 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #FFFFFF;
+}
+
+ul li {
+    float: left;
+    margin: 5px;
+    background-color: #A2D8DC;
+    border: 2px solid #81B9BD;
+    border-radius: 40px;
+}
+
+ul li a {
+    display: block;
+    color: #000000;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    border-radius: 40px;
+}
+
+ul li a:hover {
+    background-color: #81B9BD;
+}
