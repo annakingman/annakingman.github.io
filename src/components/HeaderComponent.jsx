@@ -1,5 +1,4 @@
 /** Imports for header of website. */
-import { useState, useRef, useEffect } from 'react'
 import { NavLink } from 'react-router-dom'
 import { useNavigate } from 'react-router-dom'
 
@@ -7,8 +6,6 @@ import { useNavigate } from 'react-router-dom'
 const HeaderComponent = () => {
     /* Creating navigation of website */
     const navigator = useNavigate()
-    /* Creating menu reference for website */
-    const menu = useRef(null)
 
     return (
         <div style={{ margin: 0, width: '100%', backgroundColor: '#212529', position: 'sticky', top: 0, zIndex: 100 }}>

@@ -12,7 +12,9 @@ function App() {
     return (
         <div style={{ margin: 0, padding: 0, width: '100%' }}>
             <BrowserRouter>
+
                 <HeaderComponent/>
+
                 <Routes>
                     <Route path='/' element={<HomeComponent/>}></Route>
                     <Route path='/about' element={<AboutComponent/>}></Route>
@@ -20,7 +22,9 @@ function App() {
                     <Route path='/contact' element={<ContactComponent/>}></Route>
                     <Route path='/resume' element={<ResumeComponent/>}></Route>
                 </Routes>
+
                 <FooterComponent/>
+                
             </BrowserRouter>
         </div>
     )

@@ -6,5 +6,5 @@ import 'bootstrap/dist/css/bootstrap.min.css'
 createRoot(document.getElementbyId('root')).render(
     <StrictMode>
         <App/>
-    </StrictMode>
+    </StrictMode>,
 )
