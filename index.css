@@ -1,12 +1,68 @@
+body {
+    background-image: '/assets/background.png';
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+
+@font-face {
+    font-family: "Cardo Fallback";
+    src: local("Georgia");
+    size-adjust: 95.29%;
+    ascent-override: 103.92%;
+    descent-override: 38.18%;
+    line-gap-override: 0%;
+}
+
+:root {
+    --font-heading: "Allan", cursive;
+    --font-body: "Cardo", "Cardo Fallback", Georgia, serif;
+}
+
+body {
+    background-image: '/assets/background.png';
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: var(--font-body);
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.7;
+    font-optical-sizing: auto;
+}
+
+h1 {
+    padding: 60px 10px 10px 20px;
+    font-size: 48px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: 0em;
+    line-height: 1.1;
+}
+
+h3 {
+    padding: 20px 10px 10px 20px;
+    font-size: 36px;
+    font-family: var(--font-body);
+    font-weight: 500;
+    letter-spacing: 0em;
+    line-height: 1.1;
+}
+
 ul {
     list-style-type: none;
-    margin: 0;
+    margin: 5px;
     padding: 0;
     align-items: right;
     overflow: hidden;
     font-size: 16px;
-    font-family: "Verdana", sans-serif;
-    background-color: #F5F9FA;
+    font-family: var(--font-body);
+    font-weight: 400;
+    letter-spacing: 0em;
+    line-height: 1.1;
+    background-color: #E9EDEEB9;
+    border-radius: 40px;
 }
 
 ul li {
@@ -28,16 +84,4 @@ ul li a {
 
 ul li a:hover {
     background-color: #81B9BD;
-}
-
-h1 {
-    padding: 60px 10px 10px 20px;
-    font-size: 48px;
-    font-family: 'Verdana', sans-serif;
-}
-
-h3 {
-    padding: 20px 10px 10px 20px;
-    font-size: 36px;
-    font-family: 'Verdana', sans-serif;
 }
