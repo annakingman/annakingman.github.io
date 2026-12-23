@@ -6,7 +6,7 @@ ul {
     overflow: hidden;
     font-size: 16px;
     font-family: "Verdana", sans-serif;
-    background-color: #FFFFFF;
+    background-color: #F5F9FA;
 }
 
 ul li {
@@ -31,11 +31,13 @@ ul li a:hover {
 }
 
 h1 {
-    font-size: 22px;
-    font-family: 'Lucida Handwriting', cursive;
+    padding: 60px 10px 10px 20px;
+    font-size: 48px;
+    font-family: 'Verdana', sans-serif;
 }
 
 h3 {
-    font-size: 18px;
+    padding: 20px 10px 10px 20px;
+    font-size: 36px;
     font-family: 'Verdana', sans-serif;
 }
