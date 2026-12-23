@@ -2,12 +2,15 @@ ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
+    align-items: right;
     overflow: hidden;
+    font-size: 16px;
+    font-family: "Verdana", sans-serif;
     background-color: #FFFFFF;
 }
 
 ul li {
-    float: left;
+    float: right;
     margin: 5px;
     background-color: #A2D8DC;
     border: 2px solid #81B9BD;
@@ -25,4 +28,14 @@ ul li a {
 
 ul li a:hover {
     background-color: #81B9BD;
+}
+
+h1 {
+    font-size: 22px;
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+h3 {
+    font-size: 18px;
+    font-family: 'Verdana', sans-serif;
 }
