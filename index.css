@@ -18,7 +18,7 @@ body {
     font-weight: 400;
     line-height: 1.7;
     font-optical-sizing: auto;
-    background-color: #b2dca2;
+    background-color: #d2d3fd;
 }
 
 h1 {
@@ -28,6 +28,8 @@ h1 {
     font-weight: 700;
     letter-spacing: 0em;
     line-height: 1.1;
+    color: #010e2e;
+    text-shadow: 2px 2px 4px #ffffff;
 }
 
 h3 {
@@ -37,6 +39,8 @@ h3 {
     font-weight: 500;
     letter-spacing: 0em;
     line-height: 1.1;
+    color: #000000;
+    text-shadow: 1px 1px 4px #ffffff;
 }
 
 ul {
@@ -47,7 +51,7 @@ ul {
     overflow: hidden;
     font-size: 16px;
     font-family: var(--font-body);
-    font-weight: 400;
+    font-weight: 600;
     letter-spacing: 0em;
     line-height: 1.1;
     background-color: #E9EDEEB9;
