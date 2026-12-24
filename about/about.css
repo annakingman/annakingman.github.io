@@ -18,18 +18,18 @@ body {
     font-weight: 400;
     line-height: 1.7;
     font-optical-sizing: auto;
-    background-color: #d2d3fd;
+    background-color: #AAC9E3;
 }
 
 h1 {
-    padding: 60px 10px 10px 40px;
+    padding: 10px 10px 10px 40px;
     font-size: 70px;
     font-family: var(--font-heading);
     font-weight: 700;
     letter-spacing: 2px;
     line-height: 1.1;
-    color: #010e2e;
-    text-shadow: 2px 2px 4px #ffffff;
+    color: #C9E3AA;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.3);
 }
 
 h3 {
@@ -40,15 +40,15 @@ h3 {
     letter-spacing: 1px;
     line-height: 1.1;
     color: #000000;
-    text-shadow: 1px 1px 4px #ffffff;
 }
 
 img {
-    padding: 20px 10px 10px 40px;
-    size: 50%;
+    padding: 20px 10px 10px 60px;
+    width: 50%;
+    height: 50%;
     border-radius: 50%;
-    border: 10px solid #182E91;
-    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.20);
+    border: 5px solid #ADE3AA;
+    box-shadow: 3px 2px 10px rgba(0, 0, 0, 0.2);
 }
 
 .column {
@@ -86,15 +86,9 @@ img {
 
 .container {
     padding: 10px 40px;
-    position: absolute;
-    width: 25px;
-    height: 25px;
-    right: -17px;
-    background-color: #ffffff;
-    border: 4px solid #0210b4;
-    top: 15px;
-    border-radius: 50%;
-    z-index: 1;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
 }
 
 .container::after {
@@ -191,18 +185,18 @@ ul {
     font-size: 16px;
     font-family: var(--font-body);
     font-weight: 600;
-    letter-spacing: 0em;
+    letter-spacing: 1px;
     line-height: 1.1;
-    background-color: #E9EDEEB9;
+    background-color: #AAADE3;
     border-radius: 40px;
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
 }
 
 ul li {
     float: right;
     margin: 5px;
-    background-color: #A2D8DC;
-    border: 2px solid #81B9BD;
-    border-radius: 40px;
+    background-color: #C4AAE3;
+    border-radius: 25px;
 }
 
 ul li a {
@@ -211,9 +205,13 @@ ul li a {
     text-align: center;
     padding: 14px 16px;
     text-decoration: none;
-    border-radius: 40px;
+    border-radius: 25px;
+    border: 3px solid #A985D6;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
 }
 
 ul li a:hover {
-    background-color: #81B9BD;
+    background-color: #EBC9ED;
+    border-color: #E0AAE3;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.3);
 }

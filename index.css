@@ -22,7 +22,7 @@ body {
 }
 
 h1 {
-    padding: 60px 10px 10px 60px;
+    padding: 100px 10px 10px 80px;
     font-size: 70px;
     font-family: var(--font-heading);
     font-weight: 700;
@@ -33,7 +33,7 @@ h1 {
 }
 
 h3 {
-    padding: 20px 10px 10px 60px;
+    padding: 20px 10px 10px 80px;
     font-size: 36px;
     font-family: var(--font-body);
     font-weight: 500;
@@ -52,18 +52,18 @@ ul {
     font-size: 16px;
     font-family: var(--font-body);
     font-weight: 600;
-    letter-spacing: 0em;
+    letter-spacing: 1px;
     line-height: 1.1;
-    background-color: #E9EDEEB9;
+    background-color: #AAADE3;
     border-radius: 40px;
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
 }
 
 ul li {
     float: right;
     margin: 5px;
-    background-color: #A2D8DC;
-    border: 2px solid #81B9BD;
-    border-radius: 40px;
+    background-color: #C4AAE3;
+    border-radius: 25px;
 }
 
 ul li a {
@@ -72,9 +72,13 @@ ul li a {
     text-align: center;
     padding: 14px 16px;
     text-decoration: none;
-    border-radius: 40px;
+    border-radius: 25px;
+    border: 3px solid #A985D6;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
 }
 
 ul li a:hover {
-    background-color: #81B9BD;
+    background-color: #EBC9ED;
+    border-color: #E0AAE3;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.3);
 }
